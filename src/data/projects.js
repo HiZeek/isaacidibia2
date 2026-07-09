@@ -29,6 +29,7 @@ export const projects = [
     tags: ["React Native", "Expo", "Firebase", "TypeScript"],
     github: null,
     live: null,
+    status: "In development",
     featured: true,
   },
   {

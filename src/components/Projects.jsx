@@ -104,7 +104,7 @@ function ProjectCard({ project }) {
         </div>
       ) : (
         <p className="border-t border-white/5 pt-4 text-xs text-text-muted">
-          Private / client work
+          {project.status ?? "Private / client work"}
         </p>
       )}
     </motion.article>
