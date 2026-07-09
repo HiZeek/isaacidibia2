@@ -5,7 +5,7 @@ import { Section } from "./ui/Section"
 import { fadeUp, staggerContainer, viewportOnce } from "../lib/motion"
 
 const socials = [
-  { href: "mailto:hello@hizeek.dev", icon: Mail, label: "Email" },
+  { href: "mailto:idibiaisaac3@gmail.com", icon: Mail, label: "Email" },
   { href: "https://github.com/HiZeek", icon: IconGithub, label: "GitHub" },
   { href: "https://www.linkedin.com/in/isaac-idibia/", icon: IconLinkedin, label: "LinkedIn" },
   { href: "https://x.com/IsaacIdibia", icon: IconTwitter, label: "Twitter" },
@@ -33,11 +33,11 @@ export function Contact() {
 
         <motion.div variants={fadeUp} className="mb-8">
           <a
-            href="mailto:hello@hizeek.dev"
+            href="mailto:idibiaisaac3@gmail.com"
             className="inline-flex items-center gap-2 text-lg text-accent transition-colors hover:text-accent-muted"
           >
             <Mail size={18} />
-            hello@hizeek.dev
+            idibiaisaac3@gmail.com
           </a>
         </motion.div>
 
