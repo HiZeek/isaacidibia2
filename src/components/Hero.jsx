@@ -32,10 +32,10 @@ export function Hero() {
             variants={fadeUp}
             className="max-w-md text-sm leading-relaxed text-text-muted md:text-base"
           >
-            I&apos;m a Frontend and React Native Engineer with over five years
-            of experience building fast, accessible, and scalable digital
-            products. From fintech dashboards to mobile applications, I enjoy
-            turning complex ideas into intuitive user experiences.
+            I&apos;m a Full-Stack Engineer with 5+ years building production
+            systems across fintech and Web3. I work across React, Next.js,
+            Node.js, and React Native — from APIs and auth to interfaces people
+            actually enjoy using.
           </motion.p>
 
           <motion.div variants={fadeUp} className="flex flex-wrap gap-3 pt-2">
@@ -55,7 +55,7 @@ export function Hero() {
               github
             </a>
             <a
-              href="https://drive.google.com/file/d/1JKG9Dpp9NmgSFChRwlDjMxq7Sz7fnvFu/view?usp=sharing"
+              href="/Isaac_Idibia_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded border border-white/10 px-5 py-2.5 text-sm text-text-muted transition-all duration-300 hover:border-white/20 hover:text-text-primary"

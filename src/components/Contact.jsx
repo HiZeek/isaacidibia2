@@ -1,5 +1,5 @@
 import { motion } from "framer-motion"
-import { Mail } from "lucide-react"
+import { Mail, Phone } from "lucide-react"
 import { IconGithub, IconLinkedin, IconTwitter } from "./icons/SocialIcons"
 import { Section } from "./ui/Section"
 import { fadeUp, staggerContainer, viewportOnce } from "../lib/motion"
@@ -31,13 +31,20 @@ export function Contact() {
           teams.
         </motion.p>
 
-        <motion.div variants={fadeUp} className="mb-8">
+        <motion.div variants={fadeUp} className="mb-8 space-y-3">
           <a
             href="mailto:idibiaisaac3@gmail.com"
             className="inline-flex items-center gap-2 text-lg text-accent transition-colors hover:text-accent-muted"
           >
             <Mail size={18} />
             idibiaisaac3@gmail.com
+          </a>
+          <a
+            href="tel:+2348122129831"
+            className="flex items-center gap-2 text-sm text-text-muted transition-colors hover:text-accent"
+          >
+            <Phone size={16} />
+            +234 812 212 9831
           </a>
         </motion.div>
 

@@ -2,13 +2,13 @@ import { useEffect, useState } from "react"
 
 const CODE_SNIPPET = `const developer = {
   name: "Isaac Idibia",
-  role: "Frontend & React Native Engineer",
+  role: "Full-Stack Engineer",
   location: "Abuja, Nigeria",
   experience: "5+ years",
   focus: [
     "React",
     "Next.js",
-    "React Native",
+    "Node.js",
     "TypeScript"
   ],
   openToWork: true,

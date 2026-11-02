@@ -11,7 +11,7 @@ export function Skills() {
         initial="initial"
         whileInView="animate"
         viewport={viewportOnce}
-        className="grid gap-6 md:grid-cols-3"
+        className="grid gap-6 md:grid-cols-2"
       >
         {skillGroups.map((group) => (
           <motion.div

@@ -2,7 +2,7 @@ export const experience = [
   {
     id: "cngn",
     company: "cNGN (WrappedCBDC Limited)",
-    role: "Frontend Team Lead",
+    role: "Full-Stack Engineer",
     period: "Jan 2024 — Present",
     context: {
       before: "Abuja, Nigeria · ",
@@ -10,18 +10,17 @@ export const experience = [
       after: " · CBN-backed regulated stablecoin platform",
     },
     highlights: [
-      "Head a 4-person frontend team delivering production-grade dashboards and UIs for Nigeria's first regulated stablecoin, supporting 10,000+ wallet holders on the cNGN platform.",
-      "Architected and shipped the cNGN token website using Next.js, React Server Components, and Tailwind CSS, achieving a 95+ Lighthouse performance score across all pages.",
-      "Drove a 40% reduction in average page load time through code splitting, lazy loading, and image optimization strategies across the core application.",
-      "Established a test-first engineering culture by introducing Jest + React Testing Library, raising test coverage from near-zero to 80%+ across 6 major frontend modules.",
-      "Mentored 2 junior engineers through structured code reviews and pair programming — both reached mid-level proficiency within 8 months.",
-      "Coordinated daily with backend, blockchain, and design teams in an agile squad, consistently delivering sprint milestones on schedule.",
+      "Led a 4-person engineering team — setting architecture direction, coding standards, CI/CD workflows, and Git branching strategies across the full stack.",
+      "Collaborated with backend engineers to define REST API contracts, debug integration failures, and optimise data rendering — reducing API-related errors by 60%.",
+      "Shipped the cNGN web platform with Next.js and React Server Components, achieving a 95+ Lighthouse score and a 40% page-load improvement.",
+      "Introduced Jest and React Testing Library, raising test coverage from near-zero to 80%+ across 6 modules.",
+      "Mentored 2 junior engineers through structured code reviews and pair programming — both reached mid-level within 8 months.",
     ],
   },
   {
     id: "tirra",
     company: "Tirra (formerly Azawire)",
-    role: "Frontend & Mobile Engineer",
+    role: "Full-Stack & Mobile Engineer",
     period: "Jan 2024 — Dec 2025",
     context: {
       before: "Abuja, Nigeria · ",
@@ -29,11 +28,34 @@ export const experience = [
       after: " · Stablecoin-powered cross-border payments platform",
     },
     highlights: [
-      "Built and shipped Tirra's React Native mobile app from scratch — a stablecoin payments wallet enabling NGN-to-USD/USDC cross-border transfers via cNGN and USDC rails.",
-      "Designed and implemented full payments UI including send, receive, swap, and transaction history flows across iOS and Android from a shared codebase.",
-      "Developed Tirra's web dashboard for account management, KYC onboarding, and transaction monitoring using Next.js and Tailwind CSS.",
-      "Integrated WhatsApp Flows as a primary distribution channel and collaborated with backend engineers on Stellar/Soroban and Bridge (by Stripe) payment rails.",
-      "Led iOS App Store submission strategy and maintained Tirra's brand design system across web, mobile, and WhatsApp interfaces.",
+      "Integrated Stripe Bridge payment APIs and Stellar/Soroban smart contract endpoints, with fault-tolerant consumption layers, error handling, and retry logic.",
+      "Designed JWT-based authentication and KYC onboarding flows across web and mobile.",
+      "Built and integrated 5 WhatsApp Business API flows — PIN verification, registration, send, withdraw, and swap — as a low-friction payment channel.",
+      "Built Tirra's React Native app for iOS and Android, a stablecoin wallet with NGN-to-USDC transfers, and led the iOS App Store submission.",
+    ],
+  },
+  {
+    id: "redehub",
+    company: "Redehub Ltd",
+    role: "Full-Stack Developer (Contract)",
+    period: "Sept 2020 — Jan 2024",
+    context: "Kaduna, Nigeria · Client products across e-commerce, SaaS, and media",
+    highlights: [
+      "Delivered full-stack features across 10+ client projects, working across React, Next.js, TypeScript, and backend API integration.",
+      "Implemented third-party integrations for payments, logistics, and CMS — including auth, data mapping, and edge-case error handling.",
+      "Led code reviews across 3 concurrent project teams, reducing post-release bug rates by an estimated 25%.",
+    ],
+  },
+  {
+    id: "try-ortho",
+    company: "Try Ortho Ltd",
+    role: "Frontend Developer",
+    period: "Oct 2022 — Sept 2023",
+    context: "Abuja, Nigeria · Healthcare technology platform",
+    highlights: [
+      "Integrated the frontend with 6 REST and GraphQL endpoints for real-time patient data, working with backend to resolve schema mismatches and slow loads.",
+      "Resolved 30+ performance and functionality bugs, improving session duration and reducing bounce rate by an estimated 18%.",
+      "Optimised the asset delivery pipeline, lifting Lighthouse scores from about 62 to 88 on key product pages.",
     ],
   },
 ]

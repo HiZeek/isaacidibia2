@@ -28,10 +28,11 @@ export function About() {
             accessible, and easy to understand.
           </p>
           <p>
-            Over the past five years, I&apos;ve worked on production
-            applications across fintech, healthcare, and web3. I enjoy solving
-            real-world problems with thoughtful design, clean architecture, and
-            maintainable code.
+            Over the past five years, I&apos;ve built and led production
+            systems across fintech, healthcare, and Web3 — APIs, authentication,
+            dashboards, and mobile wallets. I like owning delivery end to end:
+            scoping the problem, setting the standard, and shipping reliable
+            software.
           </p>
           <p className="text-text-code">
             <span className="text-accent">const</span> currently ={" "}
